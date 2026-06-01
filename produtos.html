@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Produtos – FerroForte</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <link href="css/estilo.css" rel="stylesheet" />
+  <style>
+    .hero-inner {
+      background: var(--preto);
+      padding: 100px 0 60px;
+      border-bottom: 4px solid var(--laranja);
+    }
+    .sidebar-filter { position: sticky; top: 90px; }
+    .filter-title {
+      font-family: var(--fonte-titulo);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--preto);
+      padding: 0.6rem 0;
+      border-bottom: 2px solid var(--laranja);
+      margin-bottom: 0.8rem;
+      font-weight: 700;
+    }
+    .form-check-label { font-size: 0.88rem; }
+    .form-check-input:checked { background-color: var(--laranja); border-color: var(--laranja); }
+    .prod-badge {
+      position: absolute;
+      top: 10px; left: 10px;
+      background: var(--laranja);
+      color: #fff;
+      font-family: var(--fonte-titulo);
+      font-size: 0.7rem;
+      letter-spacing: 1px;
+      padding: 0.15rem 0.6rem;
+      text-transform: uppercase;
+    }
+    .prod-card-wrap { position: relative; }
+    .range-label { font-size: 0.8rem; color: var(--cinza-med); }
+    input[type=range]::-webkit-slider-thumb { background: var(--laranja); }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="mainNavbar" class="navbar navbar-expand-lg fixed-top">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="index.html">
+      <i class="fas fa-hard-hat me-2 text-laranja"></i>Ferro<span>Forte</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#sobre">Sobre Nós</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#servicos">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link active" href="produtos.html">Catálogo</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#contato">Contato</a></li>
+        <li class="nav-item"><a class="nav-link" href="equipe.html">Equipe</a></li>
+      </ul>
+      <div class="ms-3 d-flex align-items-center gap-1">
+        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO INTERNO -->
+<div class="hero-inner text-center text-white">
+  <div class="container">
+    <span class="section-label" style="color:#aaa;display:block;margin-bottom:.4rem">Mais de 2.500 itens</span>
+    <h1 class="section-title" style="color:#fff;font-size:clamp(2rem,4vw,3.2rem)">Catálogo Completo</h1>
+    <div class="title-bar centered"></div>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb justify-content-center">
+        <li class="breadcrumb-item"><a href="index.html" class="text-laranja">Início</a></li>
+        <li class="breadcrumb-item active text-muted">Catálogo</li>
+      </ol>
+    </nav>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+    <div class="row g-4">
+      <!-- Sidebar -->
+      <div class="col-lg-3">
+        <div class="sidebar-filter">
+          <div class="bg-white p-3 shadow-sm mb-3">
+            <div class="filter-title">Categorias</div>
+            <div class="form-check mb-1"><input class="form-check-input" type="checkbox" id="cat1" checked /><label class="form-check-label" for="cat1">Cimento e Argamassa (48)</label></div>
+            <div class="form-check mb-1"><input class="form-check-input" type="checkbox" id="cat2" /><label class="form-check-label" for="cat2">Ferragens e Estrutura (125)</label></div>
+            <div class="form-check mb-1"><input class="form-check-input" type="checkbox" id="cat3" /><label class="form-check-label" for="cat3">Hidráulica (96)</label></div>
+            <div class="form-check mb-1"><input class="form-check-input" type="checkbox" id="cat4" /><label class="form-check-label" for="cat4">Elétrica (83)</label></div>
+            <div class="form-check mb-1"><input class="form-check-input" type="checkbox" id="cat5" /><label class="form-check-label" for="cat5">Pisos e Revestimentos (142)</label></div>
+            <div class="form-check mb-1"><input class="form-check-input" type="checkbox" id="cat6" /><label class="form-check-label" for="cat6">Tintas (67)</label></div>
+            <div class="form-check mb-1"><input class="form-check-input" type="checkbox" id="cat7" /><label class="form-check-label" for="cat7">Ferramentas (210)</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox" id="cat8" /><label class="form-check-label" for="cat8">Alvenaria (88)</label></div>
+          </div>
+
+          <div class="bg-white p-3 shadow-sm mb-3">
+            <div class="filter-title">Faixa de Preço</div>
+            <input type="range" class="form-range" min="0" max="2000" value="1000" id="precoRange" />
+            <div class="d-flex justify-content-between range-label">
+              <span>R$ 0</span><span>R$ 1.000</span>
+            </div>
+          </div>
+
+          <div class="bg-white p-3 shadow-sm mb-3">
+            <div class="filter-title">Marcas</div>
+            <div class="form-check mb-1"><input class="form-check-input" type="checkbox" id="m1" /><label class="form-check-label" for="m1">Votoran</label></div>
+            <div class="form-check mb-1"><input class="form-check-input" type="checkbox" id="m2" /><label class="form-check-label" for="m2">Tigre</label></div>
+            <div class="form-check mb-1"><input class="form-check-input" type="checkbox" id="m3" /><label class="form-check-label" for="m3">Sika</label></div>
+            <div class="form-check mb-1"><input class="form-check-input" type="checkbox" id="m4" /><label class="form-check-label" for="m4">Bosch</label></div>
+            <div class="form-check"><input class="form-check-input" type="checkbox" id="m5" /><label class="form-check-label" for="m5">Coral</label></div>
+          </div>
+
+          <div class="bg-white p-3 shadow-sm">
+            <div class="filter-title">Disponibilidade</div>
+            <div class="form-check mb-1"><input class="form-check-input" type="radio" name="disp" id="disp1" checked /><label class="form-check-label" for="disp1">Todos</label></div>
+            <div class="form-check mb-1"><input class="form-check-input" type="radio" name="disp" id="disp2" /><label class="form-check-label" for="disp2">Em estoque</label></div>
+            <div class="form-check"><input class="form-check-input" type="radio" name="disp" id="disp3" /><label class="form-check-label" for="disp3">Promoção</label></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produtos Grid -->
+      <div class="col-lg-9">
+        <!-- Barra de busca + ordenação -->
+        <div class="d-flex flex-wrap gap-3 mb-4 align-items-center">
+          <div class="flex-grow-1">
+            <div class="input-group">
+              <input type="text" class="form-control" placeholder="Buscar produto..." />
+              <button class="btn btn-laranja" style="border-radius:0"><i class="fas fa-search"></i></button>
+            </div>
+          </div>
+          <select class="form-select" style="max-width:180px;border-radius:0;border-left:3px solid var(--laranja)">
+            <option>Mais relevante</option>
+            <option>Menor preço</option>
+            <option>Maior preço</option>
+            <option>A–Z</option>
+          </select>
+        </div>
+
+        <p class="text-muted small mb-3">Exibindo <strong>24</strong> de <strong>859</strong> produtos</p>
+
+        <div class="row g-4">
+          <!-- Produto com badge PROMOÇÃO -->
+          <div class="col-sm-6 col-xl-4">
+            <div class="prod-card card prod-card-wrap h-100">
+              <span class="prod-badge">Promoção</span>
+              <div class="prod-img-placeholder">🧱</div>
+              <div class="card-body">
+                <p class="prod-cat mb-1">Cimento</p>
+                <h5 class="card-title">Cimento CP II 50kg</h5>
+                <p class="text-muted small">Alta resistência, ideal para fundações.</p>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <div>
+                    <span class="text-decoration-line-through text-muted small">R$ 45,90</span><br>
+                    <span class="prod-price">R$ 38,90</span>
+                  </div>
+                  <button class="btn btn-laranja btn-sm">Pedir</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-xl-4">
+            <div class="prod-card card prod-card-wrap h-100">
+              <span class="prod-badge" style="background:var(--preto)">Novo</span>
+              <div class="prod-img-placeholder">🔩</div>
+              <div class="card-body">
+                <p class="prod-cat mb-1">Ferragens</p>
+                <h5 class="card-title">Vergalhão CA-50 10mm</h5>
+                <p class="text-muted small">Barra de aço nervurada 12 metros.</p>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <span class="prod-price">R$ 69,00</span>
+                  <button class="btn btn-laranja btn-sm">Pedir</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-xl-4">
+            <div class="prod-card card h-100">
+              <div class="prod-img-placeholder">💧</div>
+              <div class="card-body">
+                <p class="prod-cat mb-1">Hidráulica</p>
+                <h5 class="card-title">Cano PVC 100mm 6m</h5>
+                <p class="text-muted small">Para esgoto e águas pluviais.</p>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <span class="prod-price">R$ 58,50</span>
+                  <button class="btn btn-laranja btn-sm">Pedir</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-xl-4">
+            <div class="prod-card card h-100">
+              <div class="prod-img-placeholder">⚡</div>
+              <div class="card-body">
+                <p class="prod-cat mb-1">Elétrica</p>
+                <h5 class="card-title">Disjuntor Bipolar 20A</h5>
+                <p class="text-muted small">DIN, certificado INMETRO.</p>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <span class="prod-price">R$ 28,90</span>
+                  <button class="btn btn-laranja btn-sm">Pedir</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-xl-4">
+            <div class="prod-card card h-100">
+              <div class="prod-img-placeholder">🪟</div>
+              <div class="card-body">
+                <p class="prod-cat mb-1">Pisos</p>
+                <h5 class="card-title">Cerâmica 45x45cm Bege</h5>
+                <p class="text-muted small">Acabamento acetinado, uso interno.</p>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <span class="prod-price">R$ 32,00<small>/m²</small></span>
+                  <button class="btn btn-laranja btn-sm">Pedir</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-xl-4">
+            <div class="prod-card card h-100">
+              <div class="prod-img-placeholder">🪣</div>
+              <div class="card-body">
+                <p class="prod-cat mb-1">Tintas</p>
+                <h5 class="card-title">Tinta Látex PVA 18L</h5>
+                <p class="text-muted small">Para interiores, boa cobertura.</p>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <span class="prod-price">R$ 89,90</span>
+                  <button class="btn btn-laranja btn-sm">Pedir</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-xl-4">
+            <div class="prod-card card h-100">
+              <div class="prod-img-placeholder">🔨</div>
+              <div class="card-body">
+                <p class="prod-cat mb-1">Ferramentas</p>
+                <h5 class="card-title">Martelo de Borracha 500g</h5>
+                <p class="text-muted small">Para assentamento de pisos e revestimentos.</p>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <span class="prod-price">R$ 24,50</span>
+                  <button class="btn btn-laranja btn-sm">Pedir</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-xl-4">
+            <div class="prod-card card prod-card-wrap h-100">
+              <span class="prod-badge">Promoção</span>
+              <div class="prod-img-placeholder">🏗️</div>
+              <div class="card-body">
+                <p class="prod-cat mb-1">Alvenaria</p>
+                <h5 class="card-title">Tijolo Cerâmico 8 Furos</h5>
+                <p class="text-muted small">Lote com 1000 unidades, frete grátis.</p>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <span class="prod-price">R$ 890,00<small>/mil</small></span>
+                  <button class="btn btn-laranja btn-sm">Pedir</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-xl-4">
+            <div class="prod-card card h-100">
+              <div class="prod-img-placeholder">🛁</div>
+              <div class="card-body">
+                <p class="prod-cat mb-1">Hidráulica</p>
+                <h5 class="card-title">Chuveiro Elétrico 6800W</h5>
+                <p class="text-muted small">Temperatura ajustável, vazão 2,5 L/min.</p>
+                <div class="d-flex justify-content-between align-items-center mt-2">
+                  <span class="prod-price">R$ 119,00</span>
+                  <button class="btn btn-laranja btn-sm">Pedir</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Paginação -->
+        <nav class="mt-5 d-flex justify-content-center" aria-label="Paginação">
+          <ul class="pagination">
+            <li class="page-item disabled"><a class="page-link" href="#" style="border-radius:0">&laquo;</a></li>
+            <li class="page-item active"><a class="page-link" href="#" style="background:var(--laranja);border-color:var(--laranja);border-radius:0">1</a></li>
+            <li class="page-item"><a class="page-link" href="#" style="border-radius:0">2</a></li>
+            <li class="page-item"><a class="page-link" href="#" style="border-radius:0">3</a></li>
+            <li class="page-item"><a class="page-link" href="#" style="border-radius:0">4</a></li>
+            <li class="page-item"><a class="page-link" href="#" style="border-radius:0">&raquo;</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER SIMPLES -->
+<footer class="py-4">
+  <div class="container text-center">
+    <div class="footer-logo mb-1">Ferro<span>Forte</span></div>
+    <small>© 2026 FerroForte Materiais de Construção. Todos os direitos reservados.</small>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

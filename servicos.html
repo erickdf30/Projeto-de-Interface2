@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serviços – FerroForte</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <link href="css/estilo.css" rel="stylesheet" />
+  <style>
+    .hero-inner { background: var(--preto); padding: 100px 0 60px; border-bottom: 4px solid var(--laranja); }
+    .passo-num {
+      width: 60px; height: 60px;
+      background: var(--laranja);
+      color: #fff;
+      font-family: var(--fonte-titulo);
+      font-size: 1.6rem;
+      font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .plano-card {
+      border: 2px solid #ddd;
+      padding: 2.5rem 2rem;
+      text-align: center;
+      transition: all 0.25s;
+      height: 100%;
+    }
+    .plano-card.destaque { border-color: var(--laranja); position: relative; }
+    .plano-card:hover { border-color: var(--laranja); box-shadow: 0 10px 30px rgba(232,80,10,0.12); }
+    .plano-badge {
+      position: absolute; top: -14px; left: 50%; transform: translateX(-50%);
+      background: var(--laranja); color: #fff;
+      font-family: var(--fonte-titulo); font-size: 0.75rem;
+      padding: 0.2rem 1rem; letter-spacing: 1px; text-transform: uppercase;
+    }
+    .plano-price {
+      font-family: var(--fonte-titulo);
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: var(--laranja);
+      line-height: 1;
+    }
+    .plano-price small { font-size: 1rem; color: var(--cinza-med); }
+    .check-item { display: flex; align-items: flex-start; gap: 0.6rem; margin-bottom: 0.6rem; font-size: 0.9rem; }
+    .check-item i { color: var(--laranja); margin-top: 2px; flex-shrink: 0; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="mainNavbar" class="navbar navbar-expand-lg fixed-top">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="index.html">
+      <i class="fas fa-hard-hat me-2 text-laranja"></i>Ferro<span>Forte</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#sobre">Sobre Nós</a></li>
+        <li class="nav-item"><a class="nav-link active" href="servicos.html">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link" href="produtos.html">Catálogo</a></li>
+        <li class="nav-item"><a class="nav-link" href="equipe.html">Equipe</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#contato">Contato</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero-inner text-center text-white">
+  <div class="container">
+    <span class="section-label" style="color:#aaa;display:block;margin-bottom:.4rem">O que oferecemos</span>
+    <h1 class="section-title" style="color:#fff;font-size:clamp(2rem,4vw,3.2rem)">Nossos Serviços</h1>
+    <div class="title-bar centered"></div>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb justify-content-center">
+        <li class="breadcrumb-item"><a href="index.html" class="text-laranja">Início</a></li>
+        <li class="breadcrumb-item active text-muted">Serviços</li>
+      </ol>
+    </nav>
+  </div>
+</div>
+
+<!-- SERVIÇOS DETALHADOS -->
+<section>
+  <div class="container">
+    <div class="row g-5 align-items-center mb-5 pb-5 border-bottom">
+      <div class="col-lg-6">
+        <span class="section-label">Serviço 01</span>
+        <h2 class="section-title" style="font-size:1.8rem">Assessoria Técnica Gratuita</h2>
+        <div class="title-bar"></div>
+        <p class="text-muted">Nossa equipe de engenheiros e arquitetos oferece consulta técnica gratuita para ajudar você a planejar sua obra. Analisamos a planta, calculamos quantitativos e indicamos os melhores produtos para cada etapa da construção.</p>
+        <div class="check-item"><i class="fas fa-check-circle"></i><span>Análise de planta baixa e memorial descritivo</span></div>
+        <div class="check-item"><i class="fas fa-check-circle"></i><span>Cálculo de materiais por ambiente e fase</span></div>
+        <div class="check-item"><i class="fas fa-check-circle"></i><span>Indicação de marcas e especificações técnicas</span></div>
+        <div class="check-item"><i class="fas fa-check-circle"></i><span>Acompanhamento durante toda a execução</span></div>
+        <a href="index.html#contato" class="btn btn-laranja mt-3">Solicitar Assessoria</a>
+      </div>
+      <div class="col-lg-6">
+        <div style="background:var(--cinza-claro);padding:2rem;border-left:4px solid var(--laranja)">
+          <h5 class="section-title mb-3" style="font-size:1rem">Como funciona?</h5>
+          <div class="d-flex gap-3 mb-3">
+            <div class="passo-num flex-shrink-0">1</div>
+            <div><strong>Agendamento</strong><br><small class="text-muted">Entre em contato por telefone, WhatsApp ou e-mail para agendar sua consulta.</small></div>
+          </div>
+          <div class="d-flex gap-3 mb-3">
+            <div class="passo-num flex-shrink-0">2</div>
+            <div><strong>Análise</strong><br><small class="text-muted">Nosso consultor analisa seu projeto e identifica todos os materiais necessários.</small></div>
+          </div>
+          <div class="d-flex gap-3 mb-3">
+            <div class="passo-num flex-shrink-0">3</div>
+            <div><strong>Orçamento</strong><br><small class="text-muted">Você recebe um orçamento detalhado em até 48 horas, sem compromisso.</small></div>
+          </div>
+          <div class="d-flex gap-3">
+            <div class="passo-num flex-shrink-0">4</div>
+            <div><strong>Entrega</strong><br><small class="text-muted">Confirmado o pedido, entregamos tudo no local da obra no prazo combinado.</small></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Entrega -->
+    <div class="row g-5 align-items-center mb-5 pb-5 border-bottom flex-row-reverse">
+      <div class="col-lg-6">
+        <span class="section-label">Serviço 02</span>
+        <h2 class="section-title" style="font-size:1.8rem">Entrega na Obra</h2>
+        <div class="title-bar"></div>
+        <p class="text-muted">Frota própria de caminhões para entrega rápida e segura de todos os materiais. Atendemos residências, obras e construtoras com pontualidade e cuidado no manuseio.</p>
+        <div class="check-item"><i class="fas fa-check-circle"></i><span>Entrega em até 24h úteis na região</span></div>
+        <div class="check-item"><i class="fas fa-check-circle"></i><span>Frete grátis acima de R$ 500</span></div>
+        <div class="check-item"><i class="fas fa-check-circle"></i><span>Agendamento de horário preferencial</span></div>
+        <div class="check-item"><i class="fas fa-check-circle"></i><span>Rastreamento do pedido em tempo real</span></div>
+        <a href="index.html#contato" class="btn btn-laranja mt-3">Solicitar Entrega</a>
+      </div>
+      <div class="col-lg-6">
+        <div style="background:var(--preto);padding:2rem;text-align:center;">
+          <div style="font-size:5rem">🚛</div>
+          <h5 class="text-white mt-2" style="font-family:var(--fonte-titulo)">Cobertura de Entrega</h5>
+          <p class="text-muted small">Brasília e entorno, Gama, Taguatinga, Ceilândia, Samambaia, Sobradinho e mais 20 cidades.</p>
+          <div class="d-flex justify-content-center gap-3 mt-3">
+            <div class="text-center">
+              <div style="font-family:var(--fonte-titulo);font-size:2rem;color:var(--laranja)">30+</div>
+              <div class="text-muted small">Cidades</div>
+            </div>
+            <div class="text-center">
+              <div style="font-family:var(--fonte-titulo);font-size:2rem;color:var(--laranja)">5</div>
+              <div class="text-muted small">Caminhões</div>
+            </div>
+            <div class="text-center">
+              <div style="font-family:var(--fonte-titulo);font-size:2rem;color:var(--laranja)">24h</div>
+              <div class="text-muted small">Prazo máx.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANOS -->
+<section style="background:var(--cinza-claro)">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-label">Planos de Fidelidade</span>
+      <h2 class="section-title">Escolha seu Plano</h2>
+      <div class="title-bar centered"></div>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4">
+        <div class="plano-card">
+          <h5 style="font-family:var(--fonte-titulo);text-transform:uppercase;font-size:1.1rem">Básico</h5>
+          <div class="plano-price my-3">Grátis</div>
+          <p class="text-muted small mb-4">Para clientes avulsos e primeiras compras.</p>
+          <div class="check-item"><i class="fas fa-check-circle"></i><span>Atendimento padrão</span></div>
+          <div class="check-item"><i class="fas fa-check-circle"></i><span>Entrega em 48h</span></div>
+          <div class="check-item"><i class="fas fa-check-circle"></i><span>Parcelamento em 6x</span></div>
+          <div class="check-item" style="opacity:0.3"><i class="fas fa-times-circle"></i><span>Assessoria técnica</span></div>
+          <div class="check-item" style="opacity:0.3"><i class="fas fa-times-circle"></i><span>Desconto exclusivo</span></div>
+          <a href="index.html#contato" class="btn btn-outline-laranja w-100 mt-3">Começar</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="plano-card destaque">
+          <div class="plano-badge">Mais Popular</div>
+          <h5 style="font-family:var(--fonte-titulo);text-transform:uppercase;font-size:1.1rem">Profissional</h5>
+          <div class="plano-price my-3">R$ 0 <small>/ cadastro</small></div>
+          <p class="text-muted small mb-4">Para autônomos, pedreiros e reformas.</p>
+          <div class="check-item"><i class="fas fa-check-circle"></i><span>Atendimento prioritário</span></div>
+          <div class="check-item"><i class="fas fa-check-circle"></i><span>Entrega em 24h</span></div>
+          <div class="check-item"><i class="fas fa-check-circle"></i><span>Parcelamento em 10x</span></div>
+          <div class="check-item"><i class="fas fa-check-circle"></i><span>Assessoria técnica inclusa</span></div>
+          <div class="check-item" style="opacity:0.3"><i class="fas fa-times-circle"></i><span>Desconto de atacado</span></div>
+          <a href="index.html#contato" class="btn btn-laranja w-100 mt-3">Cadastrar</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="plano-card">
+          <h5 style="font-family:var(--fonte-titulo);text-transform:uppercase;font-size:1.1rem">Construtora</h5>
+          <div class="plano-price my-3" style="font-size:1.8rem">Sob consulta</div>
+          <p class="text-muted small mb-4">Para construtoras, empreiteiras e incorporadoras.</p>
+          <div class="check-item"><i class="fas fa-check-circle"></i><span>Gerente de conta dedicado</span></div>
+          <div class="check-item"><i class="fas fa-check-circle"></i><span>Entrega agendada múltiplos locais</span></div>
+          <div class="check-item"><i class="fas fa-check-circle"></i><span>Parcelamento em 12x</span></div>
+          <div class="check-item"><i class="fas fa-check-circle"></i><span>Assessoria técnica full-time</span></div>
+          <div class="check-item"><i class="fas fa-check-circle"></i><span>Descontos de atacado</span></div>
+          <a href="index.html#contato" class="btn btn-outline-laranja w-100 mt-3">Falar com Consultor</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ACCORDION DÚVIDAS SERVIÇOS -->
+<section>
+  <div class="container">
+    <div class="col-lg-8 mx-auto">
+      <div class="text-center mb-4">
+        <span class="section-label">Dúvidas</span>
+        <h2 class="section-title" style="font-size:1.6rem">Perguntas Frequentes</h2>
+        <div class="title-bar centered"></div>
+      </div>
+      <div class="accordion" id="accordionServFaq">
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#sf1">
+              <i class="fas fa-question-circle me-2 text-laranja"></i> A assessoria técnica é realmente gratuita?
+            </button>
+          </h2>
+          <div id="sf1" class="accordion-collapse collapse show" data-bs-parent="#accordionServFaq">
+            <div class="accordion-body text-muted">Sim, 100% gratuita. Não cobramos nada pela análise do projeto, cálculo de quantitativos ou orientação técnica. É um benefício para todos os nossos clientes.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sf2">
+              <i class="fas fa-question-circle me-2 text-laranja"></i> Vocês entregam em fins de semana?
+            </button>
+          </h2>
+          <div id="sf2" class="accordion-collapse collapse" data-bs-parent="#accordionServFaq">
+            <div class="accordion-body text-muted">Realizamos entregas de segunda a sábado. Aos sábados o horário é das 7h às 13h. Domingos e feriados, apenas mediante consulta prévia com adicional de urgência.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sf3">
+              <i class="fas fa-question-circle me-2 text-laranja"></i> Como me cadastro no plano Profissional?
+            </button>
+          </h2>
+          <div id="sf3" class="accordion-collapse collapse" data-bs-parent="#accordionServFaq">
+            <div class="accordion-body text-muted">É simples: venha pessoalmente à nossa loja com CPF e comprovante de endereço, ou entre em contato pelo WhatsApp. O cadastro é feito em menos de 10 minutos.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sf4">
+              <i class="fas fa-question-circle me-2 text-laranja"></i> Atendem projetos em outras cidades do DF?
+            </button>
+          </h2>
+          <div id="sf4" class="accordion-collapse collapse" data-bs-parent="#accordionServFaq">
+            <div class="accordion-body text-muted">Sim! Atendemos todas as regiões administrativas do DF e municípios do entorno como Luziânia, Formosa, Alexânia e Planaltina de Goiás. Consulte disponibilidade e prazo para sua região.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-4">
+  <div class="container text-center">
+    <div class="footer-logo mb-1">Ferro<span>Forte</span></div>
+    <small>© 2026 FerroForte Materiais de Construção.</small>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

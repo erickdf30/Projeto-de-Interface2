@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Localização – FerroForte</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <link href="css/estilo.css" rel="stylesheet" />
+  <style>
+    .hero-inner { background: var(--preto); padding: 100px 0 60px; border-bottom: 4px solid var(--laranja); }
+    .unidade-card {
+      background: #fff;
+      border-left: 4px solid var(--laranja);
+      padding: 1.5rem;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+      margin-bottom: 1.5rem;
+      transition: box-shadow 0.2s;
+    }
+    .unidade-card:hover { box-shadow: 0 8px 28px rgba(232,80,10,0.12); }
+    .unidade-name {
+      font-family: var(--fonte-titulo);
+      font-size: 1.1rem;
+      text-transform: uppercase;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+    .map-full { height: 500px; }
+    .info-strip {
+      background: var(--laranja);
+      padding: 1.2rem 0;
+      color: #fff;
+    }
+    .info-strip-item { text-align: center; }
+    .info-strip i { font-size: 1.4rem; margin-bottom: 0.3rem; }
+    .info-strip .label { font-size: 0.75rem; letter-spacing: 1px; text-transform: uppercase; opacity: 0.85; }
+    .info-strip .value { font-family: var(--fonte-titulo); font-size: 1rem; font-weight: 700; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="mainNavbar" class="navbar navbar-expand-lg fixed-top">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand" href="index.html">
+      <i class="fas fa-hard-hat me-2 text-laranja"></i>Ferro<span>Forte</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#contato">Contato</a></li>
+        <li class="nav-item"><a class="nav-link active" href="mapa.html">Localização</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero-inner text-center text-white">
+  <div class="container">
+    <span class="section-label" style="color:#aaa;display:block;margin-bottom:.4rem">Onde Estamos</span>
+    <h1 class="section-title" style="color:#fff;font-size:clamp(2rem,4vw,3rem)">Nossa Localização</h1>
+    <div class="title-bar centered"></div>
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb justify-content-center">
+        <li class="breadcrumb-item"><a href="index.html" class="text-laranja">Início</a></li>
+        <li class="breadcrumb-item active text-muted">Localização</li>
+      </ol>
+    </nav>
+  </div>
+</div>
+
+<!-- INFO STRIP -->
+<div class="info-strip">
+  <div class="container">
+    <div class="row g-3">
+      <div class="col-6 col-md-3 info-strip-item">
+        <div><i class="fas fa-clock d-block"></i></div>
+        <div class="label">Horário</div>
+        <div class="value">Seg–Sáb</div>
+      </div>
+      <div class="col-6 col-md-3 info-strip-item">
+        <div><i class="fas fa-phone-alt d-block"></i></div>
+        <div class="label">Telefone</div>
+        <div class="value">(61) 3333-4444</div>
+      </div>
+      <div class="col-6 col-md-3 info-strip-item">
+        <div><i class="fab fa-whatsapp d-block"></i></div>
+        <div class="label">WhatsApp</div>
+        <div class="value">(61) 99999-8888</div>
+      </div>
+      <div class="col-6 col-md-3 info-strip-item">
+        <div><i class="fas fa-map-marker-alt d-block"></i></div>
+        <div class="label">Cidade</div>
+        <div class="value">Brasília – DF</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MAPA + UNIDADES -->
+<section>
+  <div class="container">
+    <div class="row g-5">
+      <!-- Mapa Principal -->
+      <div class="col-lg-8">
+        <h4 class="section-title mb-2" style="font-size:1.3rem">Mapa Interativo</h4>
+        <div class="title-bar"></div>
+        <p class="text-muted small mb-3">Clique no mapa para obter rotas e mais informações sobre nossa localização.</p>
+        <div class="map-wrapper map-full">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d245440.96767282882!2d-48.16082!3d-15.7801!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935a3d18df9ae275%3A0x738470e469754a24!2sBras%C3%ADlia%2C%20DF!5e0!3m2!1spt-BR!2sbr!4v1234567890"
+            width="100%" height="100%" style="border:0;display:block;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="FerroForte no Google Maps"></iframe>
+        </div>
+        <div class="d-flex gap-3 mt-3">
+          <a href="https://maps.google.com" target="_blank" class="btn btn-laranja btn-sm">
+            <i class="fas fa-directions me-1"></i> Como Chegar
+          </a>
+          <a href="https://maps.google.com" target="_blank" class="btn btn-outline-laranja btn-sm">
+            <i class="fab fa-google me-1"></i> Ver no Google Maps
+          </a>
+        </div>
+      </div>
+
+      <!-- Unidades -->
+      <div class="col-lg-4">
+        <h4 class="section-title mb-2" style="font-size:1.3rem">Nossas Unidades</h4>
+        <div class="title-bar"></div>
+
+        <div class="unidade-card">
+          <div class="unidade-name"><i class="fas fa-map-marker-alt text-laranja me-2"></i>Unidade Central</div>
+          <p class="text-muted small mb-1">Av. das Indústrias, 1250 – Setor Comercial Sul, Brasília – DF, CEP 70.000-000</p>
+          <p class="text-muted small mb-1"><i class="fas fa-clock me-1 text-laranja"></i>Seg–Sex: 7h–18h | Sáb: 7h–13h</p>
+          <p class="text-muted small mb-0"><i class="fas fa-phone-alt me-1 text-laranja"></i>(61) 3333-4444</p>
+        </div>
+
+        <div class="unidade-card">
+          <div class="unidade-name"><i class="fas fa-map-marker-alt text-laranja me-2"></i>Filial Taguatinga</div>
+          <p class="text-muted small mb-1">QNL 10, Área Especial 5 – Taguatinga Norte, Brasília – DF</p>
+          <p class="text-muted small mb-1"><i class="fas fa-clock me-1 text-laranja"></i>Seg–Sex: 7h30–17h30 | Sáb: 8h–12h</p>
+          <p class="text-muted small mb-0"><i class="fas fa-phone-alt me-1 text-laranja"></i>(61) 3344-5566</p>
+        </div>
+
+        <div class="unidade-card">
+          <div class="unidade-name"><i class="fas fa-map-marker-alt text-laranja me-2"></i>Filial Gama</div>
+          <p class="text-muted small mb-1">Setor Industrial, Lote 45 – Gama Leste, DF</p>
+          <p class="text-muted small mb-1"><i class="fas fa-clock me-1 text-laranja"></i>Seg–Sex: 7h–17h | Sáb: 7h–12h</p>
+          <p class="text-muted small mb-0"><i class="fas fa-phone-alt me-1 text-laranja"></i>(61) 3355-6677</p>
+        </div>
+
+        <!-- Accordion Transporte -->
+        <h5 class="section-title mt-4 mb-2" style="font-size:1rem">Como Chegar</h5>
+        <div class="accordion" id="accordionTransporte">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#t1">
+                <i class="fas fa-car me-2 text-laranja"></i> De Carro
+              </button>
+            </h2>
+            <div id="t1" class="accordion-collapse collapse show" data-bs-parent="#accordionTransporte">
+              <div class="accordion-body text-muted small">
+                Acesse pela EPCT (Estrada Parque Ceilândia), siga até o Setor Comercial Sul. Estacionamento próprio com 50 vagas. Entrada principal pela Av. das Indústrias.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#t2">
+                <i class="fas fa-bus me-2 text-laranja"></i> De Ônibus/Metrô
+              </button>
+            </h2>
+            <div id="t2" class="accordion-collapse collapse" data-bs-parent="#accordionTransporte">
+              <div class="accordion-body text-muted small">
+                Desça na Estação Central do Metrô-DF e pegue o ônibus 110.3 ou 204.2. A parada "Setor Industrial" fica a 200m da loja.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="py-4">
+  <div class="container text-center">
+    <div class="footer-logo mb-1">Ferro<span>Forte</span></div>
+    <small>© 2026 FerroForte Materiais de Construção.</small>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FerroForte Materiais de Construção</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link href="css/estilo.css" rel="stylesheet" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════ -->
+<nav id="mainNavbar" class="navbar navbar-expand-lg fixed-top">
+  <div class="container-fluid px-4">
+    <!-- Logo -->
+    <a class="navbar-brand" href="index.html">
+      <i class="fas fa-hard-hat me-2 text-laranja"></i>Ferro<span>Forte</span>
+    </a>
+
+    <!-- Toggler Mobile -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-1">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre Nós</a></li>
+        <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link" href="#produtos">Produtos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+        <li class="nav-item"><a class="nav-link" href="equipe.html">Equipe</a></li>
+        <li class="nav-item"><a class="nav-link" href="produtos.html">Catálogo</a></li>
+      </ul>
+      <!-- Ícones Sociais -->
+      <div class="ms-3 d-flex align-items-center gap-1">
+        <a href="#" class="social-icon" data-bs-toggle="tooltip" title="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-icon" data-bs-toggle="tooltip" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-icon" data-bs-toggle="tooltip" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="#" class="social-icon" data-bs-toggle="tooltip" title="YouTube"><i class="fab fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════
+     HERO CAROUSEL
+══════════════════════════════════════════ -->
+<section id="inicio" class="p-0">
+<div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <!-- Slide 1 -->
+    <div class="carousel-item active">
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&q=80')">
+        <div class="hero-content">
+          <span class="hero-tag fade-up">Desde 1998</span>
+          <h1 class="hero-title fade-up delay-1">Construa com <em>qualidade</em><br>e confiança</h1>
+          <p class="hero-sub fade-up delay-2">Os melhores materiais de construção com preços competitivos e entrega rápida para toda a região.</p>
+          <div class="d-flex flex-wrap gap-3 fade-up delay-3">
+            <a href="#produtos" class="btn btn-laranja">Ver Produtos</a>
+            <a href="#contato" class="btn btn-outline-laranja">Solicitar Orçamento</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 2 -->
+    <div class="carousel-item">
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1587582345426-bf07f534e27c?w=1600&q=80')">
+        <div class="hero-content">
+          <span class="hero-tag">Promoção</span>
+          <h1 class="hero-title">Cimentos e <em>concreto</em><br>com 15% OFF</h1>
+          <p class="hero-sub">Aproveite nossas promoções em materiais estruturais de alta resistência.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#produtos" class="btn btn-laranja">Ver Ofertas</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Slide 3 -->
+    <div class="carousel-item">
+      <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&q=80')">
+        <div class="hero-content">
+          <span class="hero-tag">Ferramentas</span>
+          <h1 class="hero-title">Ferramentas pro<br><em>profissional</em></h1>
+          <p class="hero-sub">Linha completa de ferramentas manuais e elétricas das melhores marcas do mercado.</p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="produtos.html" class="btn btn-laranja">Catálogo Completo</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+</section>
+
+<!-- ── Stats Bar ── -->
+<div class="stats-bar">
+  <div class="container">
+    <div class="row g-3 text-center">
+      <div class="col-6 col-md-3 stat-item">
+        <div class="stat-num counter" data-target="2500" data-suffix="+">0</div>
+        <div class="stat-label">Produtos em Estoque</div>
+      </div>
+      <div class="col-6 col-md-3 stat-item">
+        <div class="stat-num counter" data-target="25" data-suffix=" anos">0</div>
+        <div class="stat-label">de Experiência</div>
+      </div>
+      <div class="col-6 col-md-3 stat-item">
+        <div class="stat-num counter" data-target="18000" data-suffix="+">0</div>
+        <div class="stat-label">Clientes Atendidos</div>
+      </div>
+      <div class="col-6 col-md-3 stat-item">
+        <div class="stat-num counter" data-target="98" data-suffix="%">0</div>
+        <div class="stat-label">Satisfação</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     SOBRE NÓS
+══════════════════════════════════════════ -->
+<section id="sobre">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <!-- Imagem -->
+      <div class="col-lg-5">
+        <div class="sobre-img-wrap">
+          <img src="https://images.unsplash.com/photo-1581092795360-fd1ca04f0952?w=800&q=80"
+               alt="Nossa loja FerroForte" class="img-fluid" loading="lazy" />
+          <div class="sobre-badge">
+            <strong>25</strong>
+            <span>Anos de<br>Tradição</span>
+          </div>
+        </div>
+      </div>
+      <!-- Texto -->
+      <div class="col-lg-7">
+        <span class="section-label">Quem Somos</span>
+        <h2 class="section-title">A sua parceira ideal<br>para construir sonhos</h2>
+        <div class="title-bar"></div>
+        <p class="text-muted mb-3">
+          A <strong>FerroForte Materiais de Construção</strong> nasceu em 1998 com um único objetivo: oferecer os melhores materiais de construção com preço justo, atendimento especializado e entrega ágil para construtoras, pedreiros e clientes particulares de toda a região.
+        </p>
+        <p class="text-muted mb-4">
+          Ao longo de 25 anos construímos relações sólidas com fornecedores e clientes, tornando-nos referência no segmento. Nossa equipe é treinada para orientar você desde o projeto até a obra concluída.
+        </p>
+
+        <!-- Accordion Sobre -->
+        <div class="accordion" id="accordionSobre">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#sobreMissao">
+                <i class="fas fa-bullseye me-2 text-laranja"></i> Nossa Missão
+              </button>
+            </h2>
+            <div id="sobreMissao" class="accordion-collapse collapse show" data-bs-parent="#accordionSobre">
+              <div class="accordion-body text-muted">
+                Fornecer materiais de construção de alta qualidade com atendimento personalizado, contribuindo para que cada obra seja realizada com segurança, eficiência e excelência.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sobreVisao">
+                <i class="fas fa-eye me-2 text-laranja"></i> Nossa Visão
+              </button>
+            </h2>
+            <div id="sobreVisao" class="accordion-collapse collapse" data-bs-parent="#accordionSobre">
+              <div class="accordion-body text-muted">
+                Ser reconhecida como a maior e mais confiável distribuidora de materiais de construção da região, expandindo nossa presença e inovando continuamente nos produtos e serviços.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sobreValores">
+                <i class="fas fa-star me-2 text-laranja"></i> Nossos Valores
+              </button>
+            </h2>
+            <div id="sobreValores" class="accordion-collapse collapse" data-bs-parent="#accordionSobre">
+              <div class="accordion-body text-muted">
+                <ul class="mb-0 ps-3">
+                  <li>Qualidade em todos os produtos</li>
+                  <li>Transparência no atendimento</li>
+                  <li>Compromisso com prazos</li>
+                  <li>Sustentabilidade na construção</li>
+                  <li>Inovação constante</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     SERVIÇOS
+══════════════════════════════════════════ -->
+<section id="servicos">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-label">O que fazemos</span>
+      <h2 class="section-title">Nossos Serviços</h2>
+      <div class="title-bar centered"></div>
+    </div>
+    <div class="row g-4">
+      <div class="col-6 col-lg-3">
+        <div class="servico-card">
+          <div class="servico-icon"><i class="fas fa-truck"></i></div>
+          <h5>Entrega Rápida</h5>
+          <p class="text-muted small mb-0">Entregamos em até 24h para toda a região metropolitana.</p>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="servico-card">
+          <div class="servico-icon"><i class="fas fa-hard-hat"></i></div>
+          <h5>Assessoria Técnica</h5>
+          <p class="text-muted small mb-0">Engenheiros e técnicos prontos para orientar seu projeto.</p>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="servico-card">
+          <div class="servico-icon"><i class="fas fa-calculator"></i></div>
+          <h5>Orçamento Grátis</h5>
+          <p class="text-muted small mb-0">Calculamos a quantidade exata de materiais sem custo.</p>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="servico-card">
+          <div class="servico-icon"><i class="fas fa-credit-card"></i></div>
+          <h5>Parcelamento</h5>
+          <p class="text-muted small mb-0">Parcele em até 12x sem juros no cartão de crédito.</p>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="servico-card">
+          <div class="servico-icon"><i class="fas fa-warehouse"></i></div>
+          <h5>Estoque Amplo</h5>
+          <p class="text-muted small mb-0">Mais de 2.500 produtos disponíveis para pronta entrega.</p>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="servico-card">
+          <div class="servico-icon"><i class="fas fa-recycle"></i></div>
+          <h5>Produtos Eco</h5>
+          <p class="text-muted small mb-0">Linha sustentável com materiais certificados e ecológicos.</p>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="servico-card">
+          <div class="servico-icon"><i class="fas fa-headset"></i></div>
+          <h5>Suporte 24h</h5>
+          <p class="text-muted small mb-0">Central de atendimento disponível via WhatsApp e telefone.</p>
+        </div>
+      </div>
+      <div class="col-6 col-lg-3">
+        <div class="servico-card">
+          <div class="servico-icon"><i class="fas fa-tag"></i></div>
+          <h5>Preço de Atacado</h5>
+          <p class="text-muted small mb-0">Condições especiais para construtoras e compradores em volume.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     PRODUTOS
+══════════════════════════════════════════ -->
+<section id="produtos">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-label">Catálogo</span>
+      <h2 class="section-title">Produtos em Destaque</h2>
+      <div class="title-bar centered"></div>
+    </div>
+
+    <!-- Filtro por categoria -->
+    <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+      <button class="btn btn-laranja btn-sm px-3">Todos</button>
+      <button class="btn btn-outline-laranja btn-sm px-3">Cimento</button>
+      <button class="btn btn-outline-laranja btn-sm px-3">Ferragens</button>
+      <button class="btn btn-outline-laranja btn-sm px-3">Hidráulica</button>
+      <button class="btn btn-outline-laranja btn-sm px-3">Elétrica</button>
+      <button class="btn btn-outline-laranja btn-sm px-3">Pisos</button>
+    </div>
+
+    <div class="row g-4">
+      <!-- Produto 1 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="prod-card card h-100">
+          <div class="prod-img-placeholder">🧱</div>
+          <div class="card-body">
+            <p class="prod-cat mb-1">Cimento</p>
+            <h5 class="card-title">Cimento CP II 50kg</h5>
+            <p class="card-text text-muted small">Alta resistência, ideal para estruturas e fundações.</p>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <span class="prod-price">R$ 38,90</span>
+              <button class="btn btn-laranja btn-sm">Pedir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Produto 2 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="prod-card card h-100">
+          <div class="prod-img-placeholder">🔩</div>
+          <div class="card-body">
+            <p class="prod-cat mb-1">Ferragens</p>
+            <h5 class="card-title">Vergalhão CA-50 12mm</h5>
+            <p class="card-text text-muted small">Barra de aço nervurada para armação de concreto.</p>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <span class="prod-price">R$ 89,00</span>
+              <button class="btn btn-laranja btn-sm">Pedir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Produto 3 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="prod-card card h-100">
+          <div class="prod-img-placeholder">🪣</div>
+          <div class="card-body">
+            <p class="prod-cat mb-1">Tintas</p>
+            <h5 class="card-title">Tinta Acrílica Parede 18L</h5>
+            <p class="card-text text-muted small">Resistente à umidade, diversas cores disponíveis.</p>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <span class="prod-price">R$ 149,90</span>
+              <button class="btn btn-laranja btn-sm">Pedir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Produto 4 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="prod-card card h-100">
+          <div class="prod-img-placeholder">🪜</div>
+          <div class="card-body">
+            <p class="prod-cat mb-1">Ferramentas</p>
+            <h5 class="card-title">Furadeira de Impacto 750W</h5>
+            <p class="card-text text-muted small">Mandril até 13mm, ideal para alvenaria e madeira.</p>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <span class="prod-price">R$ 319,00</span>
+              <button class="btn btn-laranja btn-sm">Pedir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Produto 5 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="prod-card card h-100">
+          <div class="prod-img-placeholder">💧</div>
+          <div class="card-body">
+            <p class="prod-cat mb-1">Hidráulica</p>
+            <h5 class="card-title">Kit Registro de Gaveta 3/4"</h5>
+            <p class="card-text text-muted small">Bronze fundido de alta durabilidade.</p>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <span class="prod-price">R$ 42,50</span>
+              <button class="btn btn-laranja btn-sm">Pedir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Produto 6 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="prod-card card h-100">
+          <div class="prod-img-placeholder">⚡</div>
+          <div class="card-body">
+            <p class="prod-cat mb-1">Elétrica</p>
+            <h5 class="card-title">Cabo Elétrico 2,5mm 100m</h5>
+            <p class="card-text text-muted small">Cobre puro, isolamento duplo, certificado ABNT.</p>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <span class="prod-price">R$ 195,00</span>
+              <button class="btn btn-laranja btn-sm">Pedir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Produto 7 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="prod-card card h-100">
+          <div class="prod-img-placeholder">🪟</div>
+          <div class="card-body">
+            <p class="prod-cat mb-1">Pisos</p>
+            <h5 class="card-title">Porcelanato 60x60cm</h5>
+            <p class="card-text text-muted small">Acabamento polido, resistente ao tráfego intenso.</p>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <span class="prod-price">R$ 68,00<small>/m²</small></span>
+              <button class="btn btn-laranja btn-sm">Pedir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Produto 8 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="prod-card card h-100">
+          <div class="prod-img-placeholder">🏗️</div>
+          <div class="card-body">
+            <p class="prod-cat mb-1">Estrutura</p>
+            <h5 class="card-title">Bloco de Concreto 14x19x39</h5>
+            <p class="card-text text-muted small">Estrutural, alta resistência à compressão.</p>
+            <div class="d-flex justify-content-between align-items-center mt-2">
+              <span class="prod-price">R$ 4,90<small>/un</small></span>
+              <button class="btn btn-laranja btn-sm">Pedir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <a href="produtos.html" class="btn btn-laranja px-5 py-2">Ver Catálogo Completo</a>
+    </div>
+
+    <!-- Accordion FAQ Produtos -->
+    <div class="row mt-5">
+      <div class="col-lg-8 mx-auto">
+        <h4 class="section-title text-center mb-3" style="font-size:1.4rem">Dúvidas Frequentes sobre Produtos</h4>
+        <div class="title-bar centered"></div>
+        <div class="accordion" id="accordionProdutos">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                <i class="fas fa-question-circle me-2 text-laranja"></i> Vocês fazem entrega?
+              </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#accordionProdutos">
+              <div class="accordion-body text-muted">
+                Sim! Realizamos entregas para toda a região metropolitana em até 24 horas úteis. Para pedidos acima de R$ 500,00, o frete é grátis. Consulte nossos planos para cidades do interior.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                <i class="fas fa-question-circle me-2 text-laranja"></i> Como funciona o orçamento para obra completa?
+              </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#accordionProdutos">
+              <div class="accordion-body text-muted">
+                Nossa equipe técnica realiza a análise da planta ou memorial descritivo e calcula os quantitativos necessários. O serviço é gratuito e o orçamento é entregue em até 48 horas.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                <i class="fas fa-question-circle me-2 text-laranja"></i> Quais as formas de pagamento aceitas?
+              </button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#accordionProdutos">
+              <div class="accordion-body text-muted">
+                Aceitamos dinheiro, PIX, cartão de débito e crédito (até 12x sem juros), boleto bancário e condições especiais de prazo para empresas cadastradas.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                <i class="fas fa-question-circle me-2 text-laranja"></i> Os produtos possuem garantia?
+              </button>
+            </h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#accordionProdutos">
+              <div class="accordion-body text-muted">
+                Todos os nossos produtos são de fabricantes certificados e possuem a garantia do fabricante. Em caso de produto com defeito, realizamos a troca imediata mediante apresentação da nota fiscal.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Promoção Banner ── -->
+<div class="promo-banner">
+  <div class="container">
+    <div class="row align-items-center gy-3">
+      <div class="col-md-8">
+        <h2 class="mb-1">🏗️ Promoção do Mês: Cimento + Areia + Brita</h2>
+        <p class="mb-0">Kit completo para fundação com 20% de desconto. Válido até 31/12/2024.</p>
+      </div>
+      <div class="col-md-4 text-md-end">
+        <a href="#contato" class="btn" style="background:#fff;color:var(--laranja);font-family:var(--fonte-titulo);font-weight:700;border-radius:0;padding:.75rem 2rem;letter-spacing:1px;">QUERO O KIT</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════
+     DEPOIMENTOS
+══════════════════════════════════════════ -->
+<section id="depoimentos">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-label" style="color:#aaa">O que dizem nossos clientes</span>
+      <h2 class="section-title" style="color:#fff">Depoimentos</h2>
+      <div class="title-bar centered"></div>
+    </div>
+
+    <div id="depoCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+      <div class="carousel-inner">
+        <!-- Depo 1 -->
+        <div class="carousel-item active">
+          <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+              <div class="depo-card">
+                <div class="depo-quote">"</div>
+                <p class="depo-text">
+                  A FerroForte foi fundamental na construção da minha casa. O atendimento foi excepcional — me ajudaram a calcular tudo certinho e entregaram no prazo combinado. Recomendo sem hesitar!
+                </p>
+                <div class="stars mb-3">★★★★★</div>
+                <div class="depo-author">
+                  <div class="depo-avatar">CR</div>
+                  <div>
+                    <div class="depo-name">Carlos Roberto Silva</div>
+                    <div class="depo-role">Engenheiro Civil</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Depo 2 -->
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+              <div class="depo-card">
+                <div class="depo-quote">"</div>
+                <p class="depo-text">
+                  Compro aqui há mais de 10 anos. Preço justo, qualidade garantida e quando preciso de prazo especial, sempre me atendem. Minha construtora só trabalha com a FerroForte.
+                </p>
+                <div class="stars mb-3">★★★★★</div>
+                <div class="depo-author">
+                  <div class="depo-avatar">MA</div>
+                  <div>
+                    <div class="depo-name">Maria Aparecida Santos</div>
+                    <div class="depo-role">Proprietária de Construtora</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Depo 3 -->
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+              <div class="depo-card">
+                <div class="depo-quote">"</div>
+                <p class="depo-text">
+                  Fiz uma reforma grande e precisei de muito material. O consultor técnico me ajudou no orçamento e economizei uns 15% comprando aqui em vez do concorrente. Ótima experiência!
+                </p>
+                <div class="stars mb-3">★★★★☆</div>
+                <div class="depo-author">
+                  <div class="depo-avatar">JO</div>
+                  <div>
+                    <div class="depo-name">João Oliveira</div>
+                    <div class="depo-role">Arquiteto</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Depo 4 -->
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+              <div class="depo-card">
+                <div class="depo-quote">"</div>
+                <p class="depo-text">
+                  Trabalho como mestre de obras e compro aqui mensalmente. Nunca faltou material em estoque e o pessoal de entrega é muito prestativo. Equipe top!
+                </p>
+                <div class="stars mb-3">★★★★★</div>
+                <div class="depo-author">
+                  <div class="depo-avatar">AP</div>
+                  <div>
+                    <div class="depo-name">Antônio Pereira</div>
+                    <div class="depo-role">Mestre de Obras</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Controls -->
+      <div class="d-flex justify-content-center gap-3 mt-4">
+        <button class="btn btn-outline-laranja btn-sm px-3" type="button" data-bs-target="#depoCarousel" data-bs-slide="prev">
+          <i class="fas fa-arrow-left"></i>
+        </button>
+        <button class="btn btn-outline-laranja btn-sm px-3" type="button" data-bs-target="#depoCarousel" data-bs-slide="next">
+          <i class="fas fa-arrow-right"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     CONTATO
+══════════════════════════════════════════ -->
+<section id="contato">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-label">Fale Conosco</span>
+      <h2 class="section-title">Entre em Contato</h2>
+      <div class="title-bar centered"></div>
+    </div>
+
+    <div class="row g-5">
+      <!-- Informações -->
+      <div class="col-lg-5">
+        <h5 class="section-title mb-3" style="font-size:1.3rem">Informações</h5>
+        <div class="contato-info-item">
+          <div class="contato-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <span class="contato-icon-label">Endereço</span>
+            <span class="contato-icon-value">Av. das Indústrias, 1250 – Setor Comercial, Brasília – DF</span>
+          </div>
+        </div>
+        <div class="contato-info-item">
+          <div class="contato-icon"><i class="fas fa-phone-alt"></i></div>
+          <div>
+            <span class="contato-icon-label">Telefone</span>
+            <span class="contato-icon-value">(61) 3333-4444</span>
+          </div>
+        </div>
+        <div class="contato-info-item">
+          <div class="contato-icon"><i class="fab fa-whatsapp"></i></div>
+          <div>
+            <span class="contato-icon-label">WhatsApp</span>
+            <span class="contato-icon-value">(61) 99999-8888</span>
+          </div>
+        </div>
+        <div class="contato-info-item">
+          <div class="contato-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <span class="contato-icon-label">E-mail</span>
+            <span class="contato-icon-value">contato@ferroforte.com.br</span>
+          </div>
+        </div>
+        <div class="contato-info-item">
+          <div class="contato-icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <span class="contato-icon-label">Horário</span>
+            <span class="contato-icon-value">Seg–Sex: 7h–18h | Sáb: 7h–13h</span>
+          </div>
+        </div>
+
+        <!-- Mapa Google Maps -->
+        <div class="map-wrapper mt-3">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d245440.96767282882!2d-48.16082!3d-15.7801!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935a3d18df9ae275%3A0x738470e469754a24!2sBras%C3%ADlia%2C%20DF!5e0!3m2!1spt-BR!2sbr!4v1234567890"
+            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Localização FerroForte"></iframe>
+        </div>
+      </div>
+
+      <!-- Formulário -->
+      <div class="col-lg-7">
+        <div class="bg-white p-4 shadow-sm">
+          <h5 class="section-title mb-3" style="font-size:1.3rem">Envie sua Mensagem</h5>
+          <form id="contatoForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Nome Completo *</label>
+                <input type="text" class="form-control" placeholder="Seu nome" required />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Telefone</label>
+                <input type="tel" class="form-control" placeholder="(61) 99999-9999" />
+              </div>
+              <div class="col-12">
+                <label class="form-label">E-mail *</label>
+                <input type="email" class="form-control" placeholder="seuemail@exemplo.com" required />
+              </div>
+              <div class="col-12">
+                <label class="form-label">Assunto</label>
+                <select class="form-select">
+                  <option value="">Selecione um assunto...</option>
+                  <option>Solicitar orçamento</option>
+                  <option>Informações sobre produtos</option>
+                  <option>Dúvidas sobre entrega</option>
+                  <option>Reclamação</option>
+                  <option>Parceria comercial</option>
+                  <option>Outros</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label">Mensagem *</label>
+                <textarea class="form-control" rows="5" placeholder="Descreva sua dúvida ou pedido..." required></textarea>
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="lgpdCheck" required />
+                  <label class="form-check-label small text-muted" for="lgpdCheck">
+                    Concordo com o tratamento dos meus dados conforme a <a href="#" class="text-laranja">Política de Privacidade</a>.
+                  </label>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-laranja w-100 py-2">
+                  <i class="fas fa-paper-plane me-2"></i> Enviar Mensagem
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer class="py-5">
+  <div class="container">
+    <div class="row g-4">
+      <!-- Col 1 -->
+      <div class="col-lg-4">
+        <div class="footer-logo mb-2"><i class="fas fa-hard-hat me-2" style="color:var(--laranja)"></i>Ferro<span>Forte</span></div>
+        <p class="small">Sua parceira de confiança em materiais de construção desde 1998. Qualidade, preço justo e entrega rápida.</p>
+        <div class="footer-social mt-3 d-flex gap-2">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+      <!-- Col 2 -->
+      <div class="col-6 col-lg-2">
+        <h6>Links Rápidos</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-1"><a href="#inicio">Início</a></li>
+          <li class="mb-1"><a href="#sobre">Sobre Nós</a></li>
+          <li class="mb-1"><a href="#servicos">Serviços</a></li>
+          <li class="mb-1"><a href="#produtos">Produtos</a></li>
+          <li class="mb-1"><a href="equipe.html">Equipe</a></li>
+          <li class="mb-1"><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <!-- Col 3 -->
+      <div class="col-6 col-lg-2">
+        <h6>Categorias</h6>
+        <ul class="list-unstyled small">
+          <li class="mb-1"><a href="produtos.html">Cimento e Argamassa</a></li>
+          <li class="mb-1"><a href="produtos.html">Ferragens e Estrutura</a></li>
+          <li class="mb-1"><a href="produtos.html">Hidráulica</a></li>
+          <li class="mb-1"><a href="produtos.html">Elétrica</a></li>
+          <li class="mb-1"><a href="produtos.html">Pisos e Revestimentos</a></li>
+          <li class="mb-1"><a href="produtos.html">Tintas</a></li>
+        </ul>
+      </div>
+      <!-- Col 4 -->
+      <div class="col-lg-4">
+        <h6>Newsletter</h6>
+        <p class="small mb-2">Receba promoções e novidades direto no seu e-mail.</p>
+        <div class="input-group">
+          <input type="email" class="form-control" placeholder="Seu e-mail" style="border-radius:0;border-left:3px solid var(--laranja)" />
+          <button class="btn btn-laranja" style="border-radius:0">OK</button>
+        </div>
+        <p class="small mt-3 mb-1"><i class="fas fa-map-marker-alt text-laranja me-2"></i>Av. das Indústrias, 1250 – Brasília/DF</p>
+        <p class="small mb-1"><i class="fas fa-phone-alt text-laranja me-2"></i>(61) 3333-4444</p>
+        <p class="small"><i class="fas fa-clock text-laranja me-2"></i>Seg–Sex: 7h–18h | Sáb: 7h–13h</p>
+      </div>
+    </div>
+    <hr class="footer-divider mt-4" />
+    <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <small>© 2026 FerroForte Materiais de Construção. Todos os direitos reservados.</small>
+      <small class="d-flex gap-3">
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Termos de Uso</a>
+      </small>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast de sucesso -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index:9999">
+  <div id="toastSucesso" class="toast align-items-center text-white border-0"
+       style="background:var(--laranja)" role="alert">
+    <div class="d-flex">
+      <div class="toast-body"><i class="fas fa-check-circle me-2"></i>Mensagem enviada com sucesso!</div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
